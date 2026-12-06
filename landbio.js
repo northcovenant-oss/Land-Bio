@@ -1093,10 +1093,11 @@ function describeClimate(name) {
 // as here so it isn't lost.
 //
 // Percentages are given by the source table; the four keys per row always
-// sum to 100. Two rows in the source table (Tundra, Humid Sub-tropical)
-// don't correspond to any climate this project actually uses (its ten
-// climates are the CLIMATE_DETAILS/describeClimate keys above) and are
-// omitted here as a result. Two more needed a naming reconciliation:
+// sum to 100. Tundra, Humid Sub-Tropical and Tropical Monsoon were added
+// for the Layout B world, whose provinces use them as dominant climates
+// (without a row, an Energy province in those climates got no fuel at
+// all). "Humid Subtropical" is the same row under the spelling some other
+// tables in this file use. Two more needed a naming reconciliation:
 // "Continental" -> "Humid Continental" and "Tropical Wet" -> "Tropical
 // Rainforest", both used consistently as the same climate elsewhere in
 // this project under those exact names.
@@ -1111,6 +1112,10 @@ const RESOURCE_WEIGHTS_BY_CLIMATE = {
   "Humid Continental":   { "Coal": 65, "Natural Gas": 30, "Oil": 4,  "Uranium": 1 },
   "Oceanic":             { "Coal": 25, "Natural Gas": 20, "Oil": 54, "Uranium": 1 },
   "Tropical Rainforest": { "Coal": 5,  "Natural Gas": 5,  "Oil": 89, "Uranium": 1 },
+  "Tropical Monsoon":    { "Coal": 25, "Natural Gas": 30, "Oil": 44, "Uranium": 1 },
+  "Humid Sub-Tropical":  { "Coal": 40, "Natural Gas": 30, "Oil": 29, "Uranium": 1 },
+  "Humid Subtropical":   { "Coal": 40, "Natural Gas": 30, "Oil": 29, "Uranium": 1 },
+  "Tundra":              { "Coal": 15, "Natural Gas": 50, "Oil": 34, "Uranium": 1 },
 };
 
 // Weighted-random pick from a { label: weight } map. Weights don't need to
