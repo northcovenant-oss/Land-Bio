@@ -16,8 +16,8 @@
  * A key that isn't listed here shows as a "coming soon" placeholder. The keys
  * are wired to menu entries in map.js (LAYER_GROUPS).
  */
-// Layout B world. Maps not listed here (currents, hazards, Trewartha, fisheries, minerals) show as "coming soon".
-// Layout B world. Maps not listed here (currents, hazards, Trewartha, fisheries, minerals) show as "coming soon".
+// Layout B world. Maps not listed here (Trewartha) show as "coming soon".
+// Layout B world. Maps not listed here (Trewartha) show as "coming soon".
 const MAP_IMAGES = {
   "topography": {
     "href": "maps/topography.webp",
@@ -142,6 +142,51 @@ const MAP_IMAGES = {
     "height": 958.84998,
     "caption": "Seasonal temperature range (continentality): July minus January, absolute.",
     "legendImg": "maps/temp_range-legend.webp"
+  },
+  "currents": {
+    "href": "maps/currents.webp",
+    "x": 0,
+    "y": 0,
+    "width": 1917.7,
+    "height": 958.84998,
+    "caption": "Major ocean gyres: the big wind-driven loops of each ocean basin, strongest along their western edges. Red currents carry warm water poleward, blue carry cold water toward the equator.",
+    "legendImg": "maps/currents-legend.webp"
+  },
+  "haz_earthquakes": {
+    "href": "maps/haz_earthquakes.webp",
+    "x": 0,
+    "y": 0,
+    "width": 1917.7,
+    "height": 958.84998,
+    "caption": "Earthquake hazard from the present-day plate boundaries: highest along converging plates (subduction zones and mountain-building collisions) and sliding transform faults.",
+    "legendImg": "maps/haz_earthquakes-legend.webp"
+  },
+  "haz_volcanoes": {
+    "href": "maps/haz_volcanoes.webp",
+    "x": 0,
+    "y": 0,
+    "width": 1917.7,
+    "height": 958.84998,
+    "caption": "Volcanoes by setting: explosive arcs above subduction zones, effusive rift volcanoes, collision-belt fields and ridge islands.",
+    "legendImg": "maps/haz_volcanoes-legend.webp"
+  },
+  "haz_tornadoes": {
+    "href": "maps/haz_tornadoes.webp",
+    "x": 0,
+    "y": 0,
+    "width": 1917.7,
+    "height": 958.84998,
+    "caption": "Tornado risk: flat mid-latitude interiors where warm, humid summers meet dry air from mountains or drylands to the west.",
+    "legendImg": "maps/haz_tornadoes-legend.webp"
+  },
+  "haz_cyclones": {
+    "href": "maps/haz_cyclones.webp",
+    "x": 0,
+    "y": 0,
+    "width": 1917.7,
+    "height": 958.84998,
+    "caption": "Hurricane / typhoon risk: storms form over warm tropical seas, drift west with the trade winds, then curve poleward. Lines show sample storm tracks.",
+    "legendImg": "maps/haz_cyclones-legend.webp"
   }
 };
 

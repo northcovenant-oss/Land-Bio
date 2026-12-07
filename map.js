@@ -62,8 +62,7 @@
     { id: 'provinces', label: 'Provinces', maps: [
       { id: 'provinces', label: 'Provinces', type: 'neutral' } ] },
     { id: 'economic', label: 'Economic Output', maps: [
-      { id: 'economic', label: 'Sector Map', type: 'data' },
-      imageMap('fisheries', 'Fisheries') ] },
+      { id: 'economic', label: 'Sector Map', type: 'data' } ] },
     { id: 'bioclimate', label: 'Bioclimate', maps: [
       // the existing province-colored climate map stays the default
       { id: 'climate', label: 'Province climate', type: 'climate' },
@@ -80,26 +79,12 @@
       (registerImage('topography', MAP_IMG.topography) || registerImage('topography', TERRAIN_BASE))
         ? { id: 'terrain', label: 'Topography', type: 'image', imageKey: 'topography' }
         : { id: 'terrain', label: 'Topography', type: 'placeholder' },
-      variantMap('Currents', [
-        ['currents_warmcold', 'Warm & cold currents'],
-        ['currents_annual', 'Annual mean flow'],
-        ['currents_jan', 'January currents'],
-        ['currents_jul', 'July currents'] ]),
+      imageMap('currents', 'Ocean currents'),
       variantMap('Hazards', [
-        ['haz_earthquakes', 'Earthquakes'],
+        ['haz_cyclones', 'Hurricanes / typhoons'],
         ['haz_volcanoes', 'Volcanoes'],
-        ['haz_tsunamis', 'Tsunamis'],
-        ['haz_floods', 'Floods'],
-        ['haz_drought', 'Drought'],
-        ['haz_wildfire', 'Wildfire'],
-        ['haz_tornadoes', 'Tornadoes'],
-        ['haz_cyclone_genesis', 'Tropical cyclone formation'],
-        ['haz_cyclone_tracks', 'Tropical cyclone tracks'],
-        ['haz_cyclone_risk', 'Hurricane / typhoon risk'],
-        ['haz_floes', 'Drifting sea ice'],
-        ['haz_icebergs', 'Icebergs'],
-        ['haz_polarlows', 'Polar lows'],
-        ['haz_seafog', 'Sea fog'] ]) ] },
+        ['haz_earthquakes', 'Earthquakes'],
+        ['haz_tornadoes', 'Tornadoes'] ]) ] },
   ];
   // flat list of selectable maps per group (variants flattened), tagged with their group
   LAYER_GROUPS.forEach(function(grp){
