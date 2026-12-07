@@ -436,6 +436,13 @@ const CLIMATE_DETAILS = {
   },
 };
 
+// The province data spells two climates differently from the keys above:
+// "Humid Sub-Tropical" (with the hyphen) and "Tropical Monsoon" (calculated
+// as Tropical Wet Dry). Without these aliases their land bio climate
+// write-ups came out as empty blocks.
+CLIMATE_DETAILS["Humid Sub-Tropical"] = CLIMATE_DETAILS["Humid Subtropical"];
+CLIMATE_DETAILS["Tropical Monsoon"] = CLIMATE_DETAILS["Tropical Wet Dry"];
+
 // ---- sector shares ----
 //
 // Every province carries its own fixed sector profile in data.js
