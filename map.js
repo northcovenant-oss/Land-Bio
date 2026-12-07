@@ -67,7 +67,6 @@
       // the existing province-colored climate map stays the default
       { id: 'climate', label: 'Province climate', type: 'climate' },
       imageMap('koppen', 'K\u00f6ppen climate'),
-      imageMap('trewartha', 'Trewartha'),
       imageMap('biomes', 'Biomes'),
       variantMap('Temperature', [
         ['temp_annual', 'Annual mean temperature'],

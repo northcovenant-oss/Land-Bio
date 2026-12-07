@@ -16,8 +16,7 @@
  * A key that isn't listed here shows as a "coming soon" placeholder. The keys
  * are wired to menu entries in map.js (LAYER_GROUPS).
  */
-// Layout B world. Maps not listed here (Trewartha) show as "coming soon".
-// Layout B world. Maps not listed here (Trewartha) show as "coming soon".
+// Layout B world: every map in the menus has an image here.
 const MAP_IMAGES = {
   "topography": {
     "href": "maps/topography.webp",
